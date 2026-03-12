@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chitra & Hitarth | The Reception</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@100;200;300;400&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --gold: #c9a84c;
+            --gold-light: #e8c97a;
+            --gold-dim: rgba(201, 168, 76, 0.3);
+            --bg: #080808;
+            --bg2: #0e0e0e;
+            --text: #f0ece4;
+            --text-dim: #8a8070;
+            --glass: rgba(255,255,255,0.025);
+        }
+
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: 'Jost', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Typography */
+        h1, h2, h3 { font-family: 'Cinzel Decorative', serif; color: var(--gold); font-weight: 400; text-align: center; }
+        .subtitle { font-family: 'Cormorant Garamond', serif; font-style: italic; color: var(--gold-light); font-size: 1.5rem; text-align: center; }
+        p { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; line-height: 1.6; color: var(--text); text-align: center; }
+
+        /* HERO SECTION with Luxury Table Setup */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            /* Linear gradient adds a dark tint so the text remains readable over the image */
+            background-image: linear-gradient(to bottom, rgba(8, 8, 8, 0.6), rgba(8, 8, 8, 0.9)), 
+                              url('—Pngtree—luxury wedding reception table setup_20208841.png');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed; /* Creates a nice parallax effect */
+            padding: 2rem;
+        }
+
+        .hero h1 {
+            font-size: clamp(3rem, 8vw, 6rem);
+            margin-bottom: 0.5rem;
+            letter-spacing: 2px;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-top: 1rem;
+            font-family: 'Jost', sans-serif;
+            color: var(--text-dim);
+        }
+
+        /* DETAILS SECTION with Paper-Cut Overlay */
+        .details-section {
+            position: relative;
+            padding: 6rem 2rem;
+            background-color: var(--bg2);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        /* Injecting the Paper-Cut image as a subtle background element */
+        .details-section::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 100%;
+            height: 100%;
+            background-image: url('—Pngtree—simple and fresh paper-cut style_4212645.png');
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+            opacity: 0.05; /* Keeps it very subtle to match the moody theme */
+            pointer-events: none; /* Prevents the image from blocking clicks on text/buttons */
+            z-index: 0;
+        }
+
+        .details-content {
+            position: relative;
+            z-index: 1; /* Ensures text stays above the paper-cut background */
+            max-width: 800px;
+            background: var(--glass);
+            padding: 4rem;
+            border: 1px solid var(--gold-dim);
+            border-radius: 8px;
+            backdrop-filter: blur(10px);
+        }
+
+        .details-content h2 {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .event-info {
+            margin: 2rem 0;
+        }
+
+        .event-info span {
+            display: block;
+            color: var(--gold-light);
+            margin-top: 0.5rem;
+        }
+
+        /* Simple Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <div class="subtitle">Join us to celebrate the marriage of</div>
+        <h1>Chitra & Hitarth</h1>
+        <p>The Reception</p>
+    </section>
+
+    <section class="details-section">
+        <div class="details-content">
+            <h2>When & Where</h2>
+            <div class="event-info">
+                <p>We are thrilled to invite you to an evening of dinner, drinks, and dancing to celebrate our new life together.</p>
+            </div>
+            
+            <div class="event-info">
+                <h3>Date & Time</h3>
+                <p><span>Saturday, [Insert Date]</span></p>
+                <p>7:00 PM Onwards</p>
+            </div>
+
+            <div class="event-info">
+                <h3>Venue</h3>
+                <p><span>[Insert Venue Name]</span></p>
+                <p>[Insert Venue Address]</p>
+            </div>
+        </div>
+    </section>
+
+    </body>
+</html>
